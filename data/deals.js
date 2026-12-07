@@ -101,7 +101,7 @@ window.DEALS = {
       "eligibility": "Existing Google AI / storage subscribers first",
       "first_seen": "2026-11-25",
       "last_verified": "2026-11-25",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-26",
       "evidence": [
         {
@@ -145,16 +145,10 @@ window.DEALS = {
       "tax_inclusive": null,
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-12-06",
-      "next_check": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-28",
       "evidence": [
-        {
-          "type": "vendor_page",
-          "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
-          "checked_at": "2026-12-02",
-          "excerpt": "E See how Copilot powers everything you do in Microsoft 365. Discover more Limited-time offer Save 30% and get more from Microsoft 365 Start with Microsoft 365 Premium, now $199.99 $139.99 for your first year, and bring together powerful productivity apps with Copilot, extensive AI usage and exclusive features,1 and advanced security—all in one plan. Terms apply.* Get offer For individuals For business Paid yearly"
-        },
         {
           "type": "vendor_page",
           "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
@@ -177,6 +171,12 @@ window.DEALS = {
           "type": "vendor_page",
           "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
           "checked_at": "2026-12-06",
+          "excerpt": "E See how Copilot powers everything you do in Microsoft 365. Discover more Limited-time offer Save 30% and get more from Microsoft 365 Start with Microsoft 365 Premium, now $19.99 $13.99 for your first month, and bring together powerful productivity apps with Copilot, extensive AI usage and exclusive features,1 and advanced security—all in one plan. Terms apply.* Get offer For individuals For business Paid yearly P"
+        },
+        {
+          "type": "vendor_page",
+          "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+          "checked_at": "2026-12-07",
           "excerpt": "E See how Copilot powers everything you do in Microsoft 365. Discover more Limited-time offer Save 30% and get more from Microsoft 365 Start with Microsoft 365 Premium, now $19.99 $13.99 for your first month, and bring together powerful productivity apps with Copilot, extensive AI usage and exclusive features,1 and advanced security—all in one plan. Terms apply.* Get offer For individuals For business Paid yearly P"
         }
       ],
@@ -353,16 +353,10 @@ window.DEALS = {
       "tax_inclusive": null,
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-12-06",
-      "next_check": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-30",
       "evidence": [
-        {
-          "type": "vendor_page",
-          "url": "https://github.com/features/copilot/plans",
-          "checked_at": "2026-12-02",
-          "excerpt": "Skip to content 30% off Copilot Fusion usage until Dec 31.Learn more Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up Take flight with GitHub Copilot Pricing plans For individuals For businesses Free For getting started with GitHub Copilot. $ 0 USD Get started Open in VS Code What's included: 2,000 completions per month Access to Haiku 4.5, GPT-5 mini, and more Community Su"
-        },
         {
           "type": "vendor_page",
           "url": "https://github.com/features/copilot/plans",
@@ -385,6 +379,12 @@ window.DEALS = {
           "type": "vendor_page",
           "url": "https://github.com/features/copilot/plans",
           "checked_at": "2026-12-06",
+          "excerpt": "Skip to content 30% off Copilot Fusion usage until Dec 31.Learn more Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up Take flight with GitHub Copilot Pricing plans For individuals For businesses Free For getting started with GitHub Copilot. $ 0 USD Get started Open in VS Code What's included: 2,000 completions per month Access to Haiku 4.5, GPT-5 mini, and more Community Su"
+        },
+        {
+          "type": "vendor_page",
+          "url": "https://github.com/features/copilot/plans",
+          "checked_at": "2026-12-07",
           "excerpt": "Skip to content 30% off Copilot Fusion usage until Dec 31.Learn more Navigation Menu Products Developers Businesses Resources Pricing Search / Sign in Sign up Take flight with GitHub Copilot Pricing plans For individuals For businesses Free For getting started with GitHub Copilot. $ 0 USD Get started Open in VS Code What's included: 2,000 completions per month Access to Haiku 4.5, GPT-5 mini, and more Community Su"
         }
       ],
@@ -470,7 +470,7 @@ window.DEALS = {
       "eligibility": "New customers",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-28",
       "evidence": [
         {
@@ -857,7 +857,7 @@ window.DEALS = {
       "eligibility": "First-time subscribers, 12-month commitment",
       "first_seen": "2026-11-18",
       "last_verified": "2026-11-18",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-27",
       "evidence": [
         {
@@ -947,7 +947,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-25",
       "last_verified": "2026-11-25",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-25",
       "evidence": [
         {
@@ -1266,7 +1266,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-13",
       "last_verified": "2026-11-13",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-27",
       "evidence": [
         {
@@ -1887,7 +1887,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-24",
       "last_verified": "2026-11-24",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-29",
       "evidence": [
         {
@@ -2060,7 +2060,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-20",
       "last_verified": "2026-11-20",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -2407,7 +2407,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-20",
       "last_verified": "2026-11-20",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -2696,7 +2696,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-25",
       "last_verified": "2026-11-25",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-29",
       "evidence": [
         {
@@ -5068,7 +5068,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-25",
       "last_verified": "2026-11-30",
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "valid_until": "2026-11-30",
       "evidence": [
         {
