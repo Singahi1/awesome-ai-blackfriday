@@ -41,7 +41,7 @@ Default order is **usefulness**, not percentage. `recheck due` means the stored 
 | [TypingMind](https://www.typingmind.com/buy) | 60% off Lifetime Premium — $79.20 once instead of $198, no subscription | $198 one-time → $79.20 one-time | `BLACKFRIDAY2026` | 15 Dec | 25 Nov ([vendor](https://docs.typingmind.com/resources/ai-black-friday-deals)) |
 | [Google AI Pro](https://one.google.com/about/plans) | Up to 50% off select Google AI annual plans for existing AI / storage subscribers; some see AI Pro at $99.99 for year one. New-subscriber offers start Nov 27. | $199.99/yr → from $99.99/yr (targeted) | — | 26 Nov | 25 Nov ([tracker](https://whichaicoder.com/ai-coding-black-friday-deals/)) |
 | [Perplexity Pro](https://www.perplexity.ai/pro) | No price cut — adds $40 of Computer credits (Max adds $450) | $17/mo billed yearly → $17/mo + credits | — | — | 24 Nov ([tracker](https://www.zemith.com/en/contents/ai-black-friday-deals)) |
-| [Microsoft 365 Premium](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) | 30% off the first month ($13.99) or first year ($139.99) | $19.99/mo or $199.99/yr → $13.99 first month / $139.99 first year | — | 28 Nov | 8 Dec ([vendor](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products)) |
+| [Microsoft 365 Premium](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) | 30% off the first month ($13.99) or first year ($139.99) | $19.99/mo or $199.99/yr → $13.99 first month / $139.99 first year | — | 28 Nov | 9 Dec ([vendor](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products)) |
 | [Grok / X Premium](https://grok.com/plans) | 50% off the first month on monthly plans — Premium $30 → $15 | $30/mo → $15 first month | — | — | 16 Nov ([tracker](https://geotoolbox.ai/blog/black-friday-ai-deals)) |
 | [Flowith](https://flowith.io/pricing) | Up to 31% off Black Pass plans — Go from $9.99/mo | Black Pass list → from $9.99/mo | — | 30 Nov | 21 Nov ([tracker](https://aideals.app/deals/black-friday)) |
 
@@ -49,7 +49,7 @@ Default order is **usefulness**, not percentage. `recheck due` means the stored 
 
 | Tool | Deal | Before → after | Code | Ends | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [GitHub Copilot](https://github.com/features/copilot/plans) | 30% off Copilot Fusion model usage on paid plans (plan price unchanged: Pro $10, Pro+ $39, Max $100) | Fusion usage at list price → 30% off usage | — | 30 Nov | 8 Dec ([vendor](https://github.com/features/copilot/plans)) |
+| [GitHub Copilot](https://github.com/features/copilot/plans) | 30% off Copilot Fusion model usage on paid plans (plan price unchanged: Pro $10, Pro+ $39, Max $100) | Fusion usage at list price → 30% off usage | — | 30 Nov | 9 Dec ([vendor](https://github.com/features/copilot/plans)) |
 | [Vinaa](https://vinaa.app/pricing) | Up to 45% off lifetime licences for 1, 2 or 3 Macs | — | — | — | 21 Nov ([tracker](https://aideals.app/deals/black-friday)) |
 | [Perch](https://perch.dev/) | 40% off a one-time Mac licence, solo or per team seat (first 500 orders) | — | `BLACKFRIDAY2026` | — | 21 Nov ([tracker](https://aideals.app/deals/black-friday)) |
 | [TinyCommand](https://tinycommand.com/pricing) | 90% off the first year on yearly plans — pay one month, get twelve | — | — | 7 Dec | 21 Nov ([tracker](https://aideals.app/deals/black-friday)) |
