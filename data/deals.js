@@ -1110,7 +1110,7 @@ window.DEALS = {
       "id": "openart",
       "useful": 63,
       "lifecycle": "live",
-      "verification": "verified",
+      "verification": "conflicting",
       "offer_type": "seasonal",
       "campaign": "black-friday-2026",
       "regions": [],
@@ -1119,7 +1119,7 @@ window.DEALS = {
       "eligibility": "New annual subscribers, first billing period",
       "first_seen": "2026-11-18",
       "last_verified": "2026-11-25",
-      "next_check": "2026-11-26",
+      "next_check": "2026-12-17",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -1440,7 +1440,7 @@ window.DEALS = {
       "id": "colossyan",
       "useful": 62,
       "lifecycle": "live",
-      "verification": "verified",
+      "verification": "conflicting",
       "offer_type": "seasonal",
       "campaign": "black-friday-2026",
       "regions": [],
@@ -1449,7 +1449,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-20",
       "last_verified": "2026-11-25",
-      "next_check": "2026-11-26",
+      "next_check": "2026-12-17",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -1590,7 +1590,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-18",
       "last_verified": "2026-11-18",
-      "next_check": "2026-11-26",
+      "next_check": "2026-12-17",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -2769,7 +2769,7 @@ window.DEALS = {
       "id": "noota",
       "useful": 61,
       "lifecycle": "live",
-      "verification": "stale",
+      "verification": "conflicting",
       "offer_type": "seasonal",
       "campaign": "black-friday-2026",
       "regions": [],
@@ -2778,7 +2778,7 @@ window.DEALS = {
       "eligibility": "New annual plans",
       "first_seen": "2026-11-21",
       "last_verified": "2026-11-21",
-      "next_check": "2026-11-22",
+      "next_check": "2026-12-17",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -2936,7 +2936,7 @@ window.DEALS = {
       "eligibility": "Accounts without an active paid subscription",
       "first_seen": "2026-11-21",
       "last_verified": "2026-11-21",
-      "next_check": "2026-11-26",
+      "next_check": "2026-12-17",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -3514,7 +3514,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-21",
       "last_verified": "2026-11-21",
-      "next_check": "2026-11-26",
+      "next_check": "2026-12-17",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -3717,7 +3717,7 @@ window.DEALS = {
       "eligibility": "Not stated by vendor",
       "first_seen": "2026-11-21",
       "last_verified": "2026-11-21",
-      "next_check": "2026-11-22",
+      "next_check": "2026-12-17",
       "valid_until": "2026-11-30",
       "evidence": [
         {
@@ -5014,7 +5014,7 @@ window.DEALS = {
       "id": "sitedata",
       "useful": 59,
       "lifecycle": "live",
-      "verification": "verified",
+      "verification": "conflicting",
       "offer_type": "recurring",
       "campaign": "black-friday-2026",
       "regions": [],
@@ -5023,7 +5023,7 @@ window.DEALS = {
       "eligibility": "New and existing customers",
       "first_seen": "2026-11-25",
       "last_verified": "2026-11-25",
-      "next_check": "2026-11-26",
+      "next_check": "2026-12-17",
       "valid_until": "2026-11-30",
       "evidence": [
         {
