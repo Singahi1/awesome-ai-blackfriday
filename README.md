@@ -3,7 +3,7 @@
 > A year-round list of useful AI and software deals — live offers, standing discounts and seasonal campaigns — with prices, deadlines, renewal terms and dated evidence.
 
 **[Browse the site →](https://Singahi1.github.io/awesome-ai-blackfriday/)** · **[RSS](https://Singahi1.github.io/awesome-ai-blackfriday/feed.xml)** · **[JSON](https://Singahi1.github.io/awesome-ai-blackfriday/data/deals.json)**
-**116 live** · 5 announced · 1 expired · 83 recheck due · snapshot 2026-11-25
+**116 live** · 5 announced · 1 expired · 82 recheck due · snapshot 2026-11-25
 
 **Current campaign:** [Black Friday 2026](https://singahi1.github.io/awesome-ai-blackfriday/black-friday/) — November 27.
 **Next up:** Christmas 2026 — collecting verified offers; no thin page launched yet.
@@ -49,7 +49,7 @@ Default order is **usefulness**, not percentage. `recheck due` means the stored 
 
 | Tool | Deal | Before → after | Code | Ends | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [GitHub Copilot](https://github.com/features/copilot/plans) | 30% off Copilot Fusion model usage on paid plans (plan price unchanged: Pro $10, Pro+ $39, Max $100) | Fusion usage at list price → 30% off usage | — | 30 Nov | 31 Dec ([vendor](https://github.com/features/copilot/plans)) |
+| [GitHub Copilot](https://github.com/features/copilot/plans) | 30% off Copilot Fusion model usage on paid plans (plan price unchanged: Pro $10, Pro+ $39, Max $100) | Fusion usage at list price → 30% off usage | — | 30 Nov | 1 Jan ([vendor](https://github.com/features/copilot/plans)) |
 | [Vinaa](https://vinaa.app/pricing) | Up to 45% off lifetime licences for 1, 2 or 3 Macs | — | — | — | 21 Nov ([tracker](https://aideals.app/deals/black-friday)) |
 | [Perch](https://perch.dev/) | 40% off a one-time Mac licence, solo or per team seat (first 500 orders) | — | `BLACKFRIDAY2026` | — | 21 Nov ([tracker](https://aideals.app/deals/black-friday)) |
 | [TinyCommand](https://tinycommand.com/pricing) | 90% off the first year on yearly plans — pay one month, get twelve | — | — | 7 Dec | 21 Nov ([tracker](https://aideals.app/deals/black-friday)) |
